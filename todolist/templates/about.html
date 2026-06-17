@@ -1,0 +1,81 @@
+{% extends "base.html" %}
+
+{% block title %}
+  About Page
+{% endblock title %}
+
+{% block content %}
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-10">
+
+      <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+        <div class="card-body p-5">
+
+          <div class="text-center mb-5">
+            <h2 class="fw-bold text-primary">About TodoManager</h2>
+            <p class="text-muted">
+              A simple and smart task management app built with Django.
+            </p>
+          </div>
+
+          <div class="row align-items-center g-4">
+            <div class="col-md-6">
+              <h4 class="fw-bold">Manage your tasks easily</h4>
+              <p class="text-muted">
+                TodoManager helps users create, organize, update, and track their daily tasks in one place.
+                It is designed to make productivity simple and clean.
+              </p>
+
+              <p class="text-muted">
+                This project is built using Django, HTML, CSS, Bootstrap, and database integration.
+              </p>
+
+              <a href="{% url 'todolist' %}" class="btn btn-primary rounded-pill px-4">
+                View Tasks
+              </a>
+            </div>
+
+            <div class="col-md-6">
+              <div class="bg-light rounded-4 p-4">
+                <h5 class="fw-bold mb-3">Key Features</h5>
+
+                <ul class="list-unstyled">
+                  <li class="mb-3">✅ Add new tasks</li>
+                  <li class="mb-3">✅ View task list</li>
+                  <li class="mb-3">✅ Update existing tasks</li>
+                  <li class="mb-3">✅ Delete completed tasks</li>
+                  <li class="mb-3">✅ Clean and responsive UI</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <hr class="my-5">
+
+          <div class="row text-center">
+            <div class="col-md-4">
+              <h3 class="fw-bold text-primary">Django</h3>
+              <p class="text-muted">Backend Framework</p>
+            </div>
+
+            <div class="col-md-4">
+              <h3 class="fw-bold text-primary">Bootstrap</h3>
+              <p class="text-muted">Frontend Styling</p>
+            </div>
+
+            <div class="col-md-4">
+              <h3 class="fw-bold text-primary">MySQL</h3>
+              <p class="text-muted">Database</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+{% endblock content %}

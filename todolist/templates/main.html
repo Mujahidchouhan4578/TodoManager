@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% load static %}
+
+{% block title %}
+  home Page
+{% endblock title %}
+
+{% block content %}
+  <div class="container"> 
+     <img src="{% static 'image/banner.png' %}"  height="300" width="1200" alt="notes image">
+    <div class="text-center mt-5">
+               <p class="h1">Quick and Easy to access Task</p>
+  <p class="h3">Stay organized.Stay productive</p>
+  <p class="h6">Small step of every day lead to big results.</p>
+  <button type="button" class="btn btn-primary"><a class="navbar-brand" href="todolist">Getting Started</a></button>
+
+  </div>
+      
+  </div>
+  
+
+
+{% endblock content %}

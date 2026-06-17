@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+
+{% block title %}
+ Edit Task
+{% endblock title %}
+
+{% block content %}
+ <div class=container> 
+
+   <form method="post">
+    {% csrf_token %}
+  <div class="mb.3">
+   
+    <input type="text" class="form-control" name="task" placeholder="{{current_task.task}}" , value="{{current_task.task}}">
+    <input type="hidden"  name="is_completed"  value="{{current_task.is_completed}}">
+
+  </div>
+ 
+  <button type="submit" class="btn btn-primary">Update Task</button>
+
+
+
+  
+  </form>
+
+ </div>
+
+{% endblock content %}
